@@ -1,8 +1,7 @@
 # Glimpse Android 2.8 and Windows 2.7 and macOS 2.7 with camera firmware 2.5.0
 
-[Windows x64 installer](https://github.com/iliketolistentothemarias/fuckyou/releases/download/v2.7.0/Glimpse-2.7-Windows-x64-Setup.exe) · [Android APK](https://github.com/iliketolistentothemarias/fuckyou/raw/refs/heads/main/Glimpse-2.8-Android.apk) · [Apple silicon Mac](https://github.com/iliketolistentothemarias/fuckyou/releases/download/v2.7.0/Glimpse-2.7-macOS-arm64.zip) · [Arduino sketch ZIP](https://github.com/iliketolistentothemarias/fuckyou/releases/download/v2.5.0/Glimpse-Camera-2.5.zip) · [All releases](https://github.com/iliketolistentothemarias/fuckyou/releases)
+[Windows x64 installer](https://github.com/iliketolistentothemarias/blindapp/releases/download/v2.7.0/Glimpse-2.7-Windows-x64-Setup.exe) · [Android APK](https://github.com/iliketolistentothemarias/blindapp/raw/refs/heads/main/Glimpse-2.8-Android.apk) · [Apple silicon Mac](https://github.com/iliketolistentothemarias/blindapp/releases/download/v2.7.0/Glimpse-2.7-macOS-arm64.zip) · [Arduino sketch ZIP](https://github.com/iliketolistentothemarias/blindapp/releases/download/v2.5.0/Glimpse-Camera-2.5.zip) · [All releases](https://github.com/iliketolistentothemarias/blindapp/releases)
 
-It's only for fucking cucks.
 
 All three apps use the same camera firmware. Installations automatically enroll with the live Glimpse service and AI requests can incur charges for the owner. Use only with permission. The Windows installer is unsigned and the Android APK is debug-signed.
 
@@ -12,7 +11,7 @@ Turn on **Settings → Photo and AI sounds**. A beep confirms capture started. W
 
 The live Cloudflare Worker allows 60 seconds per AI request. Android allows 75 seconds per call, read and write for camera captures and AI requests. Multiple steps such as Memorize can take longer in total. Connection failures can still occur earlier.
 
-Install the debug-signed APK over 2.7. No reflash is needed for firmware 2.5.0. Windows and macOS remain on [2.7](https://github.com/iliketolistentothemarias/fuckyou/releases/tag/v2.7.0).
+Install the debug-signed APK over 2.7. No reflash is needed for firmware 2.5.0. Windows and macOS remain on [2.7](https://github.com/iliketolistentothemarias/blindapp/releases/tag/v2.7.0).
 
 ## Memorize with automatic question detection
 
